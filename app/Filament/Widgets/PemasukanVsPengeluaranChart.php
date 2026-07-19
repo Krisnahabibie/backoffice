@@ -17,7 +17,7 @@ class PemasukanVsPengeluaranChart extends ChartWidget
         // Ambil total pemasukan per bulan, 6 bulan ke belakang (termasuk bulan berjalan)
         $pemasukan = Penjualan::query()
             ->select(
-                DB::raw("to_char(tanggal, 'YYYY-MM') as bulan"),
+                DB::raw("strftime('%Y-%m', tanggal) as bulan"),
                 DB::raw('SUM(total_pemasukan) as total')
             )
             ->where('tanggal', '>=', now()->subMonths(5)->startOfMonth())
@@ -27,7 +27,7 @@ class PemasukanVsPengeluaranChart extends ChartWidget
 
         $pengeluaran = Pengeluaran::query()
             ->select(
-                DB::raw("to_char(tanggal, 'YYYY-MM') as bulan"),
+               DB::raw("strftime('%Y-%m', tanggal) as bulan"),
                 DB::raw('SUM(nominal) as total')
             )
             ->where('tanggal', '>=', now()->subMonths(5)->startOfMonth())
