@@ -1,34 +1,53 @@
-@import "tailwindcss";
-
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-@source '../**/*.blade.php';
-@source '../**/*.js';
-
-@theme {
-    --font-sans:
-        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
-        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
-        "Noto Color Emoji";
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #e2c7a7;
+    color: #333;
+}
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #b52b27 !important;
+}
+.hero-title {
+    color: #c85a17;
+    font-weight: 800;
+}
+.btn-tjap-ebes {
+    background-color: #d9534f !important;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: all 0.3s ease;
+}
+.btn-tjap-ebes:hover {
+    background-color: #b52b27;
+    color: #fff;
+    transform: translateY(-2px);
+}
+.btn-outline-ebes {
+    border: 2px solid #c85a17;
+    color: #c85a17;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+.btn-outline-ebes:hover {
+    background-color: #c85a17;
+    color: #fff;
+}
+.feature-card,
+.menu-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+.feature-card:hover,
+.menu-card:hover {
+    transform: translateY(-5px);
 }
 
 .navbar {
-    background: #ea9d6d;
-}
-
-.navbar-brand,
-.nav-link {
-    color: white;
-}
-
-body{
-    background-color:#D3B594;
-}
-
-.hero h1{
-    color: #dc601e;
-}
-
-.hero h2{
-    color: #A86F51;
+    color: #b52b27;
 }
