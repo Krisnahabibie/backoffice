@@ -17,8 +17,8 @@
       rel="stylesheet"
     />
 
-  
-   @vite(['resources/css/app.css', 'resources/js/app.js'])
+<link rel="stylesheet" href="{{ asset('css/filament/filament/app.css') }}">
+
   </head>
   <body>
    
@@ -49,29 +49,40 @@
 
  
     <section class="container my-5 py-4">
-      <div class="row align-items-center gy-4">
-        <div class="col-lg-7">
-          <h1 class="display-4 hero-title mb-3">Selamat Datang di TJAP EBES</h1>
-          <h3 class="fw-bold text-dark mb-3">
-            Pangsit Chili Oil 100% Resep Legendaris Tjap Ebes
-          </h3>
-          <p class="lead text-secondary mb-4">
-            Nikmati perpaduan sempurna lembutnya kulit pangsit premium dengan
-            isian daging melimpah, disiram <i>chili oil</i> rahasia yang pedas,
-            gurih, dan aromatik. Sensasi kuliner legendaris yang bikin nagih di
-            setiap gigitan!
-          </p>
-          <div class="d-flex gap-3 flex-wrap">
-            <a
-              href="https://wa.me/6289697728993?text=Halo%20Tjap%20Ebes,%20saya%20mau%20pesan"
-              class="btn btn-tjap-ebes shadow"
-            >
-               Pesan via WhatsApp
+    <div class="row align-items-center">
+
+        
+        <div class="col-lg-6">
+            <h1 class="display-4 hero-title mb-3">
+                Selamat Datang di TJAP EBES
+            </h1>
+
+            <h3 class="fw-bold text-dark mb-3">
+                Pangsit Chili Oil 100% Resep Legendaris Tjap Ebes
+            </h3>
+
+            <p class="lead text-secondary mb-4">
+                Nikmati perpaduan sempurna lembutnya kulit pangsit premium
+                dengan isian daging melimpah, disiram <i>chili oil</i> rahasia
+                yang pedas, gurih, dan aromatik.
+            </p>
+
+            <a href="https://wa.me/6289697728993?text=Halo%20Tjap%20Ebes,%20saya%20mau%20pesan"
+               class="btn btn-tjap-ebes">
+                Pesan via WhatsApp
             </a>
-          </div>
         </div>
-      </div>
-    </section>
+
+
+        <div class="col-lg-6 d-flex justify-content-end ">
+            <img src="{{ asset('image/ebes.png') }}"
+                 class="img-fluid img-thumbnail w-100"
+                 style="max-width:450px;"
+                 alt="TJAP EBES">
+        </div>
+
+    </div>
+</section>
 
   
     <section id="keunggulan" class="bg-white py-5 my-5">
